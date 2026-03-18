@@ -1,0 +1,51 @@
+*{
+    margin: auto;
+}
+table{
+    width: 90%;
+    margin: auto;
+    margin-top: 3vh;
+    height: 97vh;
+}
+td{
+    width: 5%;
+    height: 7vh;
+}
+.borda{
+    border: 3px solid black;
+    border-radius: 4px;
+    text-align: center;
+}
+div{
+    text-align: left;
+}
+.MT{
+    background-color: rgb(238, 65, 88);
+}
+.AC{
+    background-color: rgba(137, 43, 226, 0.473);
+}
+.NM{
+    background-color: rgba(139, 187, 56, 0.466);
+}
+.OT{
+    background-color: rgba(30, 170, 170, 0.466);
+}
+.SM{
+    background-color: rgba(9, 221, 150, 0.425);
+}
+.MA{
+    background-color: rgba(210, 105, 30, 0.637);
+}
+.MAT{
+    background-color: rgb(255, 246, 124);
+}
+.HA{
+    background-color: rgba(9, 245, 245, 0.705);
+}
+.GS{
+    background-color: rgba(77, 77, 255, 0.644);
+}
+.LA{
+    background-color: rgba(41, 204, 204, 0.767);
+}
